@@ -12,19 +12,19 @@
 	url = ../../drobilla/sord.git
 [submodule "lv2"]
 	path = subprojects/lv2
-	url = ../lv2.git
+	url = https://github.com/lv2/lv2.git
 [submodule "lilv"]
 	path = subprojects/lilv
 	url = ../lilv.git
 [submodule "sratom"]
 	path = subprojects/sratom
-	url = ../sratom.git
+	url = https://github.com/lv2/sratom.git
 [submodule "suil"]
 	path = subprojects/suil
-	url = ../suil.git
+	url = https://github.com/lv2/suil.git
 [submodule "pugl"]
 	path = subprojects/pugl
-	url = ../pugl.git
+	url = https://github.com/lv2/pugl.git
 [submodule "lv2-examples"]
 	path = subprojects/lv2-examples
-	url = ../lv2-examples.git
+	url = https://github.com/lv2/lv2-examples.git
